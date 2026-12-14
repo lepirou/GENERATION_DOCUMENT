@@ -1,0 +1,15 @@
+MES DOCUMENTS JEC - version application (Android, iPhone, Windows)
+
+Ce dossier est le « site » de l'application. Il doit être mis en ligne une fois (adresse en https) :
+1. Créez un compte gratuit sur https://app.netlify.com/ (ou GitHub Pages).
+2. Allez sur https://app.netlify.com/drop et glissez-y CE DOSSIER entier.
+3. Netlify donne une adresse du type https://xxxx.netlify.app : c'est le lien à partager.
+
+Installer ensuite :
+- Android (Chrome) : ouvrir le lien, bouton « Installer » en haut, ou menu ⋮ > Installer l'application.
+- iPhone/iPad (Safari) : ouvrir le lien, bouton Partager > « Sur l'écran d'accueil ».
+- Windows (Chrome ou Edge) : ouvrir le lien, bouton « Installer » (ou icône dans la barre d'adresse).
+  Sans Internet : utiliser « Mes documents JEC (portable).exe ».
+
+Après installation, l'application marche sans Internet. Les informations restent sur l'appareil.
+Mise à jour : remplacer index.html, changer la ligne VERSION dans sw.js, puis re-glisser le dossier sur Netlify.
